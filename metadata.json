@@ -1,0 +1,6 @@
+{
+  "name": "Insert Disk 404",
+  "description": "An interactive, nostalgic late-1990s Indian household retro computer mystery and 404 experience built with pure HTML5, CSS3, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insert Disk 404 — My Cousin's Computer (1999)</title>
+    <meta
+      name="description"
+      content="404: This page is not here. Step inside a late-1990s retro computer to explore Rohan's diary, play Letter Rain, search missing pages, and recover Disk 404."
+    />
+    <meta property="og:title" content="Insert Disk 404 — My Cousin's Computer (1999)" />
+    <meta
+      property="og:description"
+      content="An interactive, nostalgic late-1990s retro computer mystery turning a 404 page into an unforgettable desktop exploration."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body data-stage="error">
+    <a class="skip-link" href="#main-stage">Skip to main computer screen</a>
+
+    <!-- Atmospheric late-1990s Indian study desk surround -->
+    <div class="room-stage">
+      <div class="crt-monitor" role="region" aria-label="Vintage CRT Computer Monitor">
+        <!-- CRT inner glass viewport -->
+        <div class="crt-screen" id="main-stage">
+          <!-- Screen-reader live announcements -->
+          <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+          <!-- STAGE 0: VINTAGE MAIN PAGE (ROOT "/" — LOOP START & END) -->
+          <section
+            id="stage-main"
+            class="stage-main"
+            aria-labelledby="main-story-heading"
+          >
+            <!-- 1999 Retro Browser Bar (supports typing /something to trigger 404 loop) -->
+            <header class="vintage-browser-bar" aria-label="Retro browser address bar">
+              <span class="vintage-browser-brand">NET-STUDY 99</span>
+              <form class="vintage-address-form" id="vintage-address-form">
+                <label class="sr-only" for="vintage-address-input">Page address</label>
+                <span class="vintage-address-prefix mono-tabular" aria-hidden="true">sharma-home.1999</span>
+                <input
+                  type="text"
+                  id="vintage-address-input"
+                  class="win-input vintage-address-input mono-tabular"
+                  value="/"
+                  aria-label="Address bar: change path to /something and press Go"
+                  autocomplete="off"
+                />
+                <button type="submit" class="win-btn win-btn-sm">Go</button>
+              </form>
+              <button
+                type="button"
+                id="btn-main-sound"
+                class="win-btn win-btn-sm"
+                aria-pressed="true"
+              >
+                Sound: On
+              </button>
+            </header>
+
+            <!-- Vintage 1999 Editorial Chronicle Paper -->
+            <main class="vintage-paper-scroll">
+              <article class="vintage-paper">
+                <div class="vintage-masthead">
+                  <p class="vintage-kicker mono-tabular">THE UPSTAIRS STUDY · PUNE, OCTOBER 1999</p>
+                  <h1 id="main-story-heading" class="vintage-headline">
+                    Notes From a Late-90s Indian Computer Table
+                  </h1>
+                  <p class="vintage-subtitle">
+                    A quiet family archive kept on a second-hand Pentium II — preserved between evening chai, monsoon rain, and frequent power cuts.
+                  </p>
+                </div>
+
+                <!-- Shown only after completing all 3 clues & returning home -->
+                <div id="main-restored-banner" class="main-restored-banner" hidden>
+                  <strong>Disk 404 Restored (3/3):</strong> You recovered every lost sector from Rohan Bhaiya’s computer and made it safely back home.
+                </div>
+
+                <div class="vintage-story-grid">
+                  <figure class="vintage-photo-frame">
+                    <img
+                      src="/src/assets/images/rohan_desk_1999_1795960328242.jpg"
+                      alt="A warm 1999 evening photograph of Rohan's wooden computer desk in Pune with a beige CRT monitor, floppy disks, steel tumbler of chai, spiral notebook, and brass lamp"
+                      class="vintage-photo-img"
+                      referrerpolicy="no-referrer"
+                    />
+                    <figcaption class="vintage-photo-caption mono-tabular">
+                      FIG 01 · Study Desk, Oct 1999 · 35mm Kodak Scan
+                    </figcaption>
+                  </figure>
+
+                  <div class="vintage-story-prose">
+                    <h2 class="vintage-section-title">When the House Went Quiet After 10 PM</h2>
+                    <p>
+                      Before broadband and smartphones, the family computer lived in one sacred corner of the house—usually on a heavy teak table near the wall switchboard, draped with a stitched cloth cover during the afternoon dust.
+                    </p>
+                    <p>
+                      At night, with the ceiling fan clicking gently and a steel tumbler of ginger chai cooling beside the mouse pad, my older cousin Rohan used to build small HTML pages, save them onto 3.5-inch floppy disks, and race against Pune’s sudden MSEB power cuts.
+                    </p>
+                    <p>
+                      Most of this homepage survived intact. A few older chapters, however, vanished on the night of October 23, 1999—leaving behind a strange forgotten computer whenever someone visits a missing address.
+                    </p>
+                  </div>
+                </div>
+
+                <section class="vintage-archive-section" aria-labelledby="archive-links-heading">
+                  <div class="vintage-archive-header">
+                    <h2 id="archive-links-heading" class="vintage-section-title">
+                      Archived Chapters &amp; Missing Links
+                    </h2>
+                    <p class="vintage-archive-note">
+                      Visit any missing address (or type <code>/something</code> in the address bar or browser URL) to see what happens when a page is not here.
+                    </p>
+                  </div>
+
+                  <ul class="vintage-link-list">
+                    <li>
+                      <a href="/terrace-story" class="vintage-archive-link" data-nav-path="/terrace-story">
+                        <span class="vintage-link-title">Chapter 01: Monsoon Evening on the Terrace</span>
+                        <span class="vintage-link-path mono-tabular">/terrace-story</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/rohan-games" class="vintage-archive-link" data-nav-path="/rohan-games">
+                        <span class="vintage-link-title">Chapter 02: Homemade Floppy Disk Games</span>
+                        <span class="vintage-link-path mono-tabular">/rohan-games</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/october-23-backup" class="vintage-archive-link" data-nav-path="/october-23-backup">
+                        <span class="vintage-link-title">Chapter 03: The Night the UPS Died Mid-Save</span>
+                        <span class="vintage-link-path mono-tabular">/october-23-backup</span>
+                      </a>
+                    </li>
+                  </ul>
+                </section>
+
+                <footer class="vintage-paper-footer mono-tabular">
+                  <span>SHARMA HOUSEHOLD ARCHIVE · EST. 1999</span>
+                  <span>BEST VIEWED ON A WARM CRT MONITOR</span>
+                </footer>
+              </article>
+            </main>
+          </section>
+
+          <!-- STAGE 1: 404 ERROR SCREEN (SHOWN FOR ANY NON-ROOT PATH LIKE /something) -->
+          <section
+            id="stage-error"
+            class="stage-error"
+            aria-labelledby="error-heading"
+            hidden
+          >
+            <div class="error-terminal-bar" aria-hidden="true">
+              <span class="error-bar-title">INSERT DISK 404 · PUNE LOCAL HOST</span>
+              <span class="error-bar-date">OCT 23, 1999</span>
+            </div>
+
+            <div class="error-dialog-card">
+              <div class="error-dialog-titlebar">
+                <span class="dialog-icon-slot" id="error-dialog-icon" aria-hidden="true"></span>
+                <span class="dialog-title-text">System Notice — File Not Found</span>
+              </div>
+
+              <div class="error-dialog-body">
+                <div class="error-code-block">
+                  <div class="error-code-num" aria-hidden="true">404</div>
+                  <div class="error-copy">
+                    <h1 id="error-heading" class="error-heading">404: This page is not here.</h1>
+                    <p class="error-path-line">
+                      You asked for <code id="requested-path" class="path-code">/requested-page</code>. It does not exist.
+                    </p>
+                    <p class="error-prompt">Were you looking for this page?</p>
+                  </div>
+                </div>
+
+                <div class="error-hint-note">
+                  <p>
+                    The upstairs study computer is waiting in the dark. Boot the computer and recover all 3 missing disk clues to unlock the way home.
+                  </p>
+                </div>
+
+                <div class="error-actions">
+                  <button
+                    type="button"
+                    id="btn-boot-computer"
+                    class="win-btn win-btn-primary"
+                    data-start="true"
+                  >
+                    Boot Computer
+                  </button>
+                  <button
+                    type="button"
+                    id="btn-error-sound"
+                    class="win-btn"
+                    aria-pressed="true"
+                  >
+                    Sound: On
+                  </button>
+                </div>
+              </div>
+
+              <div class="error-dialog-statusbar">
+                <span>Drive A: Insert Disk 404</span>
+                <span>Press Enter or click Boot Computer</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- STAGE 2: POWER CUT / BLACKOUT SCREEN WITH MOVING YELLOW UPS DOT -->
+          <section
+            id="stage-blackout"
+            class="stage-blackout"
+            aria-label="Power cut blackout screen"
+            hidden
+          >
+            <button
+              type="button"
+              id="btn-ups-dot"
+              class="ups-dot-btn"
+              aria-label="Click yellow UPS backup power light to switch the computer on"
+            >
+              <span class="ups-dot-core" aria-hidden="true"></span>
+            </button>
+
+            <div class="blackout-hint" aria-live="polite">
+              <p class="blackout-hint-title">POWER CUT — BACKUP UPS STANDBY</p>
+              <p class="blackout-hint-sub" id="blackout-hint-sub">
+                Tap or click the moving yellow UPS light to restore power and boot the desktop.
+              </p>
+            </div>
+          </section>
+
+          <!-- STAGE 2: THE COMPUTER DESKTOP -->
+          <section
+            id="stage-desktop"
+            class="stage-desktop"
+            aria-label="My cousin's computer desktop"
+            hidden
+          >
+            <!-- Desktop Wallpaper Canvas -->
+            <div class="desktop-workspace" id="desktop-workspace">
+              <!-- Desktop Welcome / Story Note (Pinned Top-Right on Desktop, Top on Mobile) -->
+              <aside class="desktop-note" id="desktop-note" aria-label="Computer introduction">
+                <div class="desktop-note-header">
+                  <h1 class="desktop-note-title">My cousin's computer</h1>
+                  <button
+                    type="button"
+                    id="btn-toggle-note"
+                    class="note-collapse-btn"
+                    aria-expanded="true"
+                    aria-controls="desktop-note-body"
+                    aria-label="Minimize welcome note"
+                  >
+                    —
+                  </button>
+                </div>
+                <div class="desktop-note-body" id="desktop-note-body">
+                  <p class="desktop-note-lead">
+                    Something strange happened here. Explore the computer and find out what happened.
+                  </p>
+                  <div class="desktop-progress-row">
+                    <span id="note-disk-progress" class="mono-tabular">Disk pieces found: 0/3</span>
+                    <button
+                      type="button"
+                      id="btn-note-open-disk"
+                      class="win-btn win-btn-sm"
+                    >
+                      Check Disk 404
+                    </button>
+                  </div>
+                </div>
+              </aside>
+
+              <!-- Desktop Icon Grid -->
+              <nav class="desktop-icons" aria-label="Desktop applications">
+                <button
+                  type="button"
+                  class="desktop-icon"
+                  data-app="diary"
+                  aria-label="Open Diary"
+                >
+                  <span class="desktop-icon-art" data-icon="diary" aria-hidden="true"></span>
+                  <span class="desktop-icon-label">Diary</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="desktop-icon"
+                  data-app="letter-rain"
+                  aria-label="Open Letter Rain game"
+                >
+                  <span class="desktop-icon-art" data-icon="letter-rain" aria-hidden="true"></span>
+                  <span class="desktop-icon-label">Letter Rain</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="desktop-icon"
+                  data-app="page-finder"
+                  aria-label="Open Page Finder search tool"
+                >
+                  <span class="desktop-icon-art" data-icon="page-finder" aria-hidden="true"></span>
+                  <span class="desktop-icon-label">Page Finder</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="desktop-icon"
+                  data-app="recycle-bin"
+                  aria-label="Open Recycle Bin"
+                >
+                  <span class="desktop-icon-art" data-icon="recycle-bin" aria-hidden="true"></span>
+                  <span class="desktop-icon-label">Recycle Bin</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="desktop-icon desktop-icon-disk"
+                  data-app="disk-404"
+                  id="desktop-icon-disk404"
+                  aria-label="Open Disk 404 Drive"
+                >
+                  <span class="desktop-icon-art" data-icon="disk-404" aria-hidden="true"></span>
+                  <span class="desktop-icon-label">Disk 404</span>
+                </button>
+              </nav>
+
+              <!-- Active Application Windows Layer -->
+              <div class="window-layer" id="window-layer" aria-live="off"></div>
+
+              <!-- Discovery Toast Notification -->
+              <div
+                id="discovery-toast"
+                class="discovery-toast"
+                role="status"
+                aria-live="polite"
+                hidden
+              >
+                <div class="discovery-toast-titlebar">
+                  <span>Floppy Drive A: Sector Recovered</span>
+                  <button
+                    type="button"
+                    id="btn-close-toast"
+                    class="win-close-btn"
+                    aria-label="Dismiss notification"
+                  >
+                    ×
+                  </button>
+                </div>
+                <div class="discovery-toast-body">
+                  <p id="discovery-toast-title" class="toast-heading"></p>
+                  <p id="discovery-toast-desc" class="toast-text"></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Start Menu Popover -->
+            <div
+              id="start-menu"
+              class="start-menu"
+              role="menu"
+              aria-label="Computer start menu"
+              hidden
+            >
+              <div class="start-menu-rail" aria-hidden="true">
+                <span>DISK 404</span>
+              </div>
+              <div class="start-menu-items">
+                <button type="button" class="start-menu-item" role="menuitem" data-start-app="diary">
+                  <span class="start-item-icon" data-icon="diary" aria-hidden="true"></span>
+                  <span>Diary.txt</span>
+                </button>
+                <button type="button" class="start-menu-item" role="menuitem" data-start-app="letter-rain">
+                  <span class="start-item-icon" data-icon="letter-rain" aria-hidden="true"></span>
+                  <span>Letter Rain</span>
+                </button>
+                <button type="button" class="start-menu-item" role="menuitem" data-start-app="page-finder">
+                  <span class="start-item-icon" data-icon="page-finder" aria-hidden="true"></span>
+                  <span>Page Finder</span>
+                </button>
+                <button type="button" class="start-menu-item" role="menuitem" data-start-app="recycle-bin">
+                  <span class="start-item-icon" data-icon="recycle-bin" aria-hidden="true"></span>
+                  <span>Recycle Bin</span>
+                </button>
+                <button type="button" class="start-menu-item" role="menuitem" data-start-app="disk-404">
+                  <span class="start-item-icon" data-icon="disk-404" aria-hidden="true"></span>
+                  <span>Disk 404 Drive</span>
+                </button>
+                <hr class="start-menu-divider" />
+                <button type="button" class="start-menu-item" role="menuitem" id="btn-back-to-404">
+                  <span class="start-item-icon" data-icon="warning" aria-hidden="true"></span>
+                  <span>Return to 404 Screen</span>
+                </button>
+                <button type="button" class="start-menu-item start-menu-danger" role="menuitem" id="btn-reset-progress">
+                  <span class="start-item-icon" data-icon="reset" aria-hidden="true"></span>
+                  <span>Reset Saved Progress</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Reset Confirmation Dialog -->
+            <div
+              id="reset-confirm-backdrop"
+              class="modal-backdrop"
+              hidden
+            >
+              <div
+                class="confirm-dialog"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="reset-dialog-title"
+              >
+                <div class="win-titlebar">
+                  <span id="reset-dialog-title" class="win-title-text">Reset Computer Progress?</span>
+                  <button
+                    type="button"
+                    class="win-close-btn"
+                    id="btn-reset-cancel-x"
+                    aria-label="Cancel reset"
+                  >
+                    ×
+                  </button>
+                </div>
+                <div class="confirm-dialog-body">
+                  <p>
+                    This will clear your collected Disk 404 pieces, decrypted files, diary history, and Letter Rain high score so you can replay from scratch.
+                  </p>
+                  <div class="confirm-dialog-actions">
+                    <button type="button" class="win-btn" id="btn-reset-cancel">Cancel</button>
+                    <button type="button" class="win-btn win-btn-danger" id="btn-reset-confirm">Reset Everything</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Classic Bottom Taskbar -->
+            <footer class="taskbar" aria-label="Computer taskbar">
+              <div class="taskbar-left">
+                <button
+                  type="button"
+                  id="btn-start"
+                  class="win-btn taskbar-start-btn"
+                  aria-haspopup="menu"
+                  aria-expanded="false"
+                  aria-controls="start-menu"
+                >
+                  <span class="start-btn-icon" data-icon="computer" aria-hidden="true"></span>
+                  <span>Start</span>
+                </button>
+                <div class="taskbar-windows" id="taskbar-windows" aria-label="Open windows"></div>
+              </div>
+
+              <div class="taskbar-tray">
+                <button
+                  type="button"
+                  id="taskbar-disk-btn"
+                  class="tray-btn mono-tabular"
+                  aria-label="Disk pieces found: 0 of 3. Click to open Disk 404"
+                >
+                  <span class="tray-disk-full" id="taskbar-disk-full">Disk pieces found: 0/3</span>
+                  <span class="tray-disk-short" id="taskbar-disk-short" aria-hidden="true">Disk: 0/3</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-sound-toggle"
+                  class="tray-btn"
+                  aria-pressed="true"
+                  aria-label="Toggle retro computer sound effects"
+                >
+                  <span id="sound-toggle-icon" aria-hidden="true"></span>
+                  <span id="sound-toggle-label">Sound: On</span>
+                </button>
+                <span class="tray-clock mono-tabular" id="taskbar-clock" aria-label="Computer clock">10:42 PM</span>
+              </div>
+            </footer>
+          </section>
+        </div>
+
+        <!-- Subtle CRT Bezel Bottom Trim (Desktop only) -->
+        <div class="crt-bezel-footer" aria-hidden="true">
+          <div class="crt-brand-plate">SHARMA HOUSEHOLD · PENTIUM II · 1999</div>
+          <div class="crt-hardware-leds">
+            <span class="crt-vent-group">
+              <span></span><span></span><span></span><span></span>
+            </span>
+            <span class="crt-power-label">POWER</span>
+            <span class="crt-power-led"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
